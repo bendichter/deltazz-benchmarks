@@ -1,0 +1,152 @@
+{
+  "dwiel-np07-ap-20": {
+    "path": "/acquisition/ElectricalSeriesAP/data",
+    "sha256": "f0f9236b296dd8f00034dae8d258b3481f3944a8f16658f5437133536bcd6987",
+    "shape": [
+      30000,
+      384
+    ],
+    "start": 71061177,
+    "url": "https://api.dandiarchive.org/api/assets/44207d3e-48cb-43d3-9ec8-439572da893a/download/"
+  },
+  "dwiel-np07-ap-50": {
+    "path": "/acquisition/ElectricalSeriesAP/data",
+    "sha256": "1c2288d008985582fd8d5829dafc8e2a7c2eeb67855f1be82222890bbd20c005",
+    "shape": [
+      30000,
+      384
+    ],
+    "start": 177652942,
+    "url": "https://api.dandiarchive.org/api/assets/44207d3e-48cb-43d3-9ec8-439572da893a/download/"
+  },
+  "dwiel-np07-ap-80": {
+    "path": "/acquisition/ElectricalSeriesAP/data",
+    "sha256": "d931af0622511f7f5fe23c6a6624ef1fb29530559d6e03f6a04ea33ff3a0344c",
+    "shape": [
+      30000,
+      384
+    ],
+    "start": 284244708,
+    "url": "https://api.dandiarchive.org/api/assets/44207d3e-48cb-43d3-9ec8-439572da893a/download/"
+  },
+  "ibl-cshl047-ap-20": {
+    "path": "/acquisition/ElectricalSeriesProbe00AP/data",
+    "sha256": "0f832676a502b259ae27775bdd7bbb32a1651b6ad61b2b9f8ce682f9dddc94ad",
+    "shape": [
+      30000,
+      384
+    ],
+    "start": 26598777,
+    "url": "https://api.dandiarchive.org/api/assets/f4ef09e1-b3e1-4d6b-9ad9-4aca37782d42/download/"
+  },
+  "ibl-cshl047-ap-50": {
+    "path": "/acquisition/ElectricalSeriesProbe00AP/data",
+    "sha256": "354d6fba2f6236d3d6f3db732ea6d9b3cf460b5363d384700a9a8ff3c70a6290",
+    "shape": [
+      30000,
+      384
+    ],
+    "start": 66496944,
+    "url": "https://api.dandiarchive.org/api/assets/f4ef09e1-b3e1-4d6b-9ad9-4aca37782d42/download/"
+  },
+  "ibl-cshl047-ap-80": {
+    "path": "/acquisition/ElectricalSeriesProbe00AP/data",
+    "sha256": "b568f6cdb40bd451b763c1c26e5130e55cc7a73fc584433b917100f7612f93d3",
+    "shape": [
+      30000,
+      384
+    ],
+    "start": 106395110,
+    "url": "https://api.dandiarchive.org/api/assets/f4ef09e1-b3e1-4d6b-9ad9-4aca37782d42/download/"
+  },
+  "ibl-cshl047-lf-20": {
+    "path": "/acquisition/ElectricalSeriesProbe00LF/data",
+    "sha256": "6a22a216c6289dfb40f8737953680761265433ea467a49eb73806219ecc528fe",
+    "shape": [
+      2500,
+      384
+    ],
+    "start": 2216564,
+    "url": "https://api.dandiarchive.org/api/assets/f4ef09e1-b3e1-4d6b-9ad9-4aca37782d42/download/"
+  },
+  "ibl-cshl047-lf-50": {
+    "path": "/acquisition/ElectricalSeriesProbe00LF/data",
+    "sha256": "f91839afb46a76d85e11580bfa490372a4134b2f8f7de81b939d449e836f24ae",
+    "shape": [
+      2500,
+      384
+    ],
+    "start": 5541412,
+    "url": "https://api.dandiarchive.org/api/assets/f4ef09e1-b3e1-4d6b-9ad9-4aca37782d42/download/"
+  },
+  "ibl-cshl047-lf-80": {
+    "path": "/acquisition/ElectricalSeriesProbe00LF/data",
+    "sha256": "4e386ce012fdf7baff34d2528db25e79cdaad3a698e651abc9b1e039b6ddcb1a",
+    "shape": [
+      2500,
+      384
+    ],
+    "start": 8866259,
+    "url": "https://api.dandiarchive.org/api/assets/f4ef09e1-b3e1-4d6b-9ad9-4aca37782d42/download/"
+  },
+  "jazayeri-perle-ap-20": {
+    "path": "/acquisition/ElectricalSeriesAP/data",
+    "sha256": "562f4b458ec9f79f4c929a1e0326effa92d5337842d679e6d4909645f756ac03",
+    "shape": [
+      30000,
+      384
+    ],
+    "start": 73913594,
+    "url": "https://api.dandiarchive.org/api/assets/1a088e05-0376-4280-821e-016a4face120/download/"
+  },
+  "jazayeri-perle-ap-50": {
+    "path": "/acquisition/ElectricalSeriesAP/data",
+    "sha256": "40d26de55fc20f4c562c8c50caad898256a86174863b4652265a6bedf1e5424f",
+    "shape": [
+      30000,
+      384
+    ],
+    "start": 184783985,
+    "url": "https://api.dandiarchive.org/api/assets/1a088e05-0376-4280-821e-016a4face120/download/"
+  },
+  "jazayeri-perle-ap-80": {
+    "path": "/acquisition/ElectricalSeriesAP/data",
+    "sha256": "3d8d38ff2afe91ac75d5c14a49066db55fabb62db54150c2ac7638e2689fde0d",
+    "shape": [
+      30000,
+      384
+    ],
+    "start": 295654376,
+    "url": "https://api.dandiarchive.org/api/assets/1a088e05-0376-4280-821e-016a4face120/download/"
+  },
+  "jazayeri-perle-lf-20": {
+    "path": "/acquisition/ElectricalSeriesLF/data",
+    "sha256": "8aab400ee6f56012c8c6ab7024fecb00d71672a39974cd79ef746ef760feb0ed",
+    "shape": [
+      2500,
+      384
+    ],
+    "start": 6159466,
+    "url": "https://api.dandiarchive.org/api/assets/1a088e05-0376-4280-821e-016a4face120/download/"
+  },
+  "jazayeri-perle-lf-50": {
+    "path": "/acquisition/ElectricalSeriesLF/data",
+    "sha256": "1a88638d07c485da8fb3154ffcc9b9787f2042fbe6de6ba0e3d394eec302dab1",
+    "shape": [
+      2500,
+      384
+    ],
+    "start": 15398665,
+    "url": "https://api.dandiarchive.org/api/assets/1a088e05-0376-4280-821e-016a4face120/download/"
+  },
+  "jazayeri-perle-lf-80": {
+    "path": "/acquisition/ElectricalSeriesLF/data",
+    "sha256": "47660b428b20a82e39452cf9388e7f9fe165d1c085ef3c679ed16b24d3b53372",
+    "shape": [
+      2500,
+      384
+    ],
+    "start": 24637864,
+    "url": "https://api.dandiarchive.org/api/assets/1a088e05-0376-4280-821e-016a4face120/download/"
+  }
+}
