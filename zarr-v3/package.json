@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@zarrita/storage": "^0.2.1",
+    "zarrita": "^0.7.7"
+  }
+}

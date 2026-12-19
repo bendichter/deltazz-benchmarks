@@ -1,0 +1,22 @@
+dwiel-np07-ap-20 delta 11520000 0 mismatches
+dwiel-np07-ap-20 fixed Unknown codec: numcodecs.fixedscaleoffset
+dwiel-np07-ap-20 scale 11520000 0 mismatches
+dwiel-np07-ap-20 pcodec Unknown codec: numcodecs.pcodec
+dwiel-np07-ap-20 dz Unknown codec: benchmark.dz
+dwiel-np07-ap-20 haar Unknown codec: benchmark.dz
+dwiel-np07-ap-50 scale 11520000 0 mismatches
+dwiel-np07-ap-80 scale 11520000 0 mismatches
+ibl-cshl047-ap-20 scale 11520000 0 mismatches
+ibl-cshl047-ap-50 scale 11520000 0 mismatches
+ibl-cshl047-ap-80 scale 11520000 0 mismatches
+ibl-cshl047-lf-20 scale 960000 0 mismatches
+ibl-cshl047-lf-50 scale 960000 0 mismatches
+ibl-cshl047-lf-80 scale 960000 0 mismatches
+jazayeri-perle-ap-20 scale 11520000 0 mismatches
+jazayeri-perle-ap-50 scale 11520000 0 mismatches
+jazayeri-perle-ap-80 scale 11520000 0 mismatches
+jazayeri-perle-lf-20 scale 960000 0 mismatches
+jazayeri-perle-lf-50 scale 960000 0 mismatches
+jazayeri-perle-lf-80 scale 960000 0 mismatches
+fixed True
+scale ValueError scale_offset produced a value outside the range of dtype int16 [-32768, 32767].

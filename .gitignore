@@ -17,3 +17,7 @@ __pycache__/
 /pod5
 /sprintz
 /.ruff_cache/
+/speedlog
+/zarr-v3/node_modules/
+/zarr-v3/trials.csv
+/zarr-v3/summary.csv
